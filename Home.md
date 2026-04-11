@@ -5,8 +5,6 @@ This project is based on the article "Chromosome-level genome assembly of _Nipho
 ## Objective
 The project aim is to reanalyse the sequence data and recreate the general approach in the article by Zhou et.al. 2023 through analysis with selected methods, with the goal to get an practical introduction to bioinformatic tools for genome analysis. The genome analysis will be performed on chromosome 3. 
 
-Question?
-
 ## Scope
 The workflow of the project will consist of 4 main phases that include the basic analysis that should be performed:
 * Reads preprocessing
@@ -18,6 +16,11 @@ Additionally, the workflow diagram explains the methodology in more detail, wher
 
 <img width="581" height="741" alt="Namnlöst diagram drawio" src="https://github.com/user-attachments/assets/346c25ef-82b8-4b3b-8a4d-e14f57f79a95" />
 
+The most time consuming bottlenecks in the analysis are identified:
+* Genome Assembly with _Flye_ - 5h
+* Genome Polishing with _Pilon_ - 12h
+* Read counting with featureCounts - 12h
+
 ## Meta Data
 This project utilizes the data from the article by Zhou et.al. 2023. The data was avalible at the National Genomics Data Center (BioProject accession number PRJCA017860). All data was derived from whole moss tissue (gametophyte) samples of the _N. japonicum_. The heat conditions for the trancriptomic analysis included four time gradients, in addition to a control sample. 
 
@@ -28,17 +31,38 @@ This project utilizes the data from the article by Zhou et.al. 2023. The data wa
 | RNA sequence | Illumina |
 
 ## Time Plan
+The wiki will be continously updated with the methology as the analysis have been performed. 
 
 | Date | Process | Status | Software | Estimated Time|
 | --- | --- | --- | --- | --- | 
-| 8/4 | Workshop - Github | Done | - | 4h | 
-| 16/4 | Lab - Genome assembly |  | - | 4h | 
-| 28/4 | Lab - Annotation |  |  |  | 
-|  |  |  |  |  | 
-|  |  |  |  |  | 
-|  |  |  |  |  | 
-|  |  |  |  |  | 
-|  |  |  |  |  | 
+| 8/4 | Workshop - Github | Done | Github | 4h | 
+| 10/4 | Deadline: Project plan | Done | Github | - | 
+| 13/4 | Initial reads quality control |  | FastQC | 1h | 
+| 13/4 | Short-reads trimming |  | Trimmomatic | 3h | 
+| 14/4 | Final short-reads quality control |  | FastQC | 1h | 
+| 15/4 | Genome assembly |  | Flye | 5h (16 cores) | 
+| 16/4 | Genome Polishing |  | Pilon | 12h (2 cores) |
+| 16/4 | Lab: Genome assembly |  |  | 4h | 
+| 20/4 | Genome assembly quality |  | BUSCO| <15 min | 
+| 20/4 | Genome assembly quality |  | Quast| <15 min | 
+| 21/4 | Assembly Masking |  | RepeatMasker | 1h 40 min (4 cores) | 
+| 23/4 | Structural Annotation |  | BRAKER2 | 3h (16 cores) | 
+| 24/4 | Functional Annotation |  | eggNOG-mapper | 2h (1 core) | 
+| 28/4 | Lab: Annotation |  |  | 4h | 
+| 1/5 | RNA mapping |  | HISAT2 | 20 min (16 cores) |
+| 2/5 | Read counting |  | FeatureCounts| 12h (1 core) |
+| 4/5 | Differential Expression |  | DESeq | few minutes |
+| 4-11/5 | Wiki writing: Methods and Result |  | Github |  |
+| 11/5 | Lab: RNA mapping |  |  | 4h | 
+| 11-19/5 | Wiki writing: Discussion |  | Github |  |
+| 19/5 | Lab: DE analysis |  |  | 4h | 
+| 19-22/5 | Wiki writing: Finalize |  | Github |  |
+| 22/5 | Deadline: Wiki |  | - | - | 
+| 25/5 | Deadline: Presentation slides |  | - | - | 
+| 26/5 | Project presentations |  | - | whole day | 
 
+## Data Management
+The project will be located on UPPMAX and organized into the directories _data_, _analyses_ and _code_. _data_ will contain soft links to the raw reads, the trimmed sequence data and the metadata. The _analyses_ will contain files related to the analyses, divided into sub-directories for each phase, and step of the analysis pipline. _code_ will contain the code used to run the analyses. All files will have informative names where the version or date is included in the name. 
 
-## 1.5 Data Management
+As the home directory on UPPMAX can only store up to 32 Gb, the big data will be compressed, accessible through another remote directory. 
+
