@@ -16,10 +16,11 @@ Additionally, the workflow diagram explains the methodology in more detail, wher
 
 <img width="581" height="741" alt="Namnlöst diagram drawio" src="https://github.com/user-attachments/assets/346c25ef-82b8-4b3b-8a4d-e14f57f79a95" />
 
+
 The most time consuming bottlenecks in the analysis are identified:
 * Genome Assembly with _Flye_ - 5h
 * Genome Polishing with _Pilon_ - 12h
-* Read counting with featureCounts - 12h
+* Read counting with _featureCounts_ - 12h
 
 ## Meta Data
 This project utilizes the data from the article by Zhou et.al. 2023. The data was avalible at the National Genomics Data Center (BioProject accession number PRJCA017860). All data was derived from whole moss tissue (gametophyte) samples of the _N. japonicum_. The heat conditions for the trancriptomic analysis included four time gradients, in addition to a control sample. 
