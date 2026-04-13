@@ -14,7 +14,8 @@ The workflow of the project will consist of 4 main phases that include the basic
 
 Additionally, the workflow diagram explains the methodology in more detail, where each step of the analysis is represented as well as the software utilized. The in- and output data is displayed by the arrows.
 
-<img width="581" height="741" alt="Namnlöst diagram drawio" src="https://github.com/user-attachments/assets/346c25ef-82b8-4b3b-8a4d-e14f57f79a95" />
+
+<img width="589" height="661" alt="Kopia av Namnlöst diagram drawio" src="https://github.com/user-attachments/assets/9e190488-1f1a-411f-9af8-064890bdaa1f" />
 
 
 The most time consuming bottlenecks in the analysis are identified:
