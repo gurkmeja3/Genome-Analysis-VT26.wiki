@@ -39,8 +39,8 @@ The wiki will be continously updated with the methology as the analysis have bee
 | --- | --- | --- | --- | --- | 
 | 8/4 | Workshop - Github | Done | Github | 4h | 
 | 10/4 | Deadline: Project plan | Done | Github | - | 
-| 13/4 | Initial reads quality control |  | FastQC | 1h | 
-| 13/4 | Short-reads trimming |  | Trimmomatic | 3h | 
+| 13/4 | Initial reads quality control | In progress | FastQC | 1h | 
+| 13/4 | Short-reads trimming | In progress | Trimmomatic | 3h | 
 | 14/4 | Final short-reads quality control |  | FastQC | 1h | 
 | 15/4 | Genome assembly |  | Flye | 5h (16 cores) | 
 | 16/4 | Genome Polishing |  | Pilon | 12h (2 cores) |
