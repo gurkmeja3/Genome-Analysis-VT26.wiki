@@ -6,3 +6,6 @@ Set up structure of directory. Created a soft link from the course directory con
 
 **2026/04/14**
 Trimmomatic Slurm job failed because of not enough time alocated. Resent slurm job with 12 hours alocated.  
+
+**2026/04/15**
+Trimmomatric Slurm job failed due to insignificant time alocated. Decide to only trim genomic illumina reads with same parameters. Initial quality control of Nanopore long-reads using FastQC allocating 2 cores and 30 minutes. Trimming of Nanopore long-reads using NanoFilt, 2 cores and 30 minutes. Reorganized local directory for good structure. Second quality control of genomic reads using FastQC. 
