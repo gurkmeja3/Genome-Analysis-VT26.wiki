@@ -20,7 +20,6 @@ Additionally, the workflow diagram explains the methodology in more detail, wher
 
 The most time consuming bottlenecks in the analysis are identified:
 * Genome Assembly with _Flye_ - 48h
-* Genome Assembly with _Canu_ - 18h
 * Genome Polishing with _Pilon_ - 24h
 * Structural Annotation with _BRAKER3_ - 24h
 
@@ -43,8 +42,7 @@ The wiki will be continously updated with the methology as the analysis have bee
 | 13/4 | Initial reads quality control | Done | FastQC | 1h | 
 | 13/4 | Short-reads trimming | Done | Trimmomatic | 3h | 
 | 14/4 | Final short-reads quality control | In progress | FastQC | 1h | 
-| 15/4 | Genome assembly |  | Flye | 48h (1 core) | 
-| 15/4 | Genome assembly |  | Canu | 18h (2 cores) | 
+| 15/4 | Genome assembly |  | Flye | 48h (1 core) |  
 | 16/4 | Lab: Genome assembly |  |  | 4h | 
 | 16/4 | Genome Polishing |  | Pilon | 24h (2 cores) |
 | 20/4 | Genome assembly quality |  | BUSCO| <15 min | 
