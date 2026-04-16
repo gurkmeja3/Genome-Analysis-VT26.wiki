@@ -20,9 +20,10 @@ Additionally, the workflow diagram explains the methodology in more detail, wher
 
 
 The most time consuming bottlenecks in the analysis are identified:
-* Genome Assembly with _Flye_ - 5h
-* Genome Polishing with _Pilon_ - 12h
-* Read counting with _featureCounts_ - 12h
+* Genome Assembly with _Flye_ - 48h
+* Genome Assembly with _Canu_ - 18h
+* Genome Polishing with _Pilon_ - 24h
+* Structural Annotation with _BRAKER3_ - 24h
 
 ## Meta Data
 This project utilizes the data from the article by Zhou et.al. 2023. The data was avalible at the National Genomics Data Center (BioProject accession number PRJCA017860). All data was derived from whole moss tissue (gametophyte) samples of the _N. japonicum_. The heat conditions for the trancriptomic analysis included four time gradients, in addition to a control sample. 
@@ -40,21 +41,22 @@ The wiki will be continously updated with the methology as the analysis have bee
 | --- | --- | --- | --- | --- | 
 | 8/4 | Workshop - Github | Done | Github | 4h | 
 | 10/4 | Deadline: Project plan | Done | Github | - | 
-| 13/4 | Initial reads quality control | In progress | FastQC | 1h | 
-| 13/4 | Short-reads trimming | In progress | Trimmomatic | 3h | 
-| 14/4 | Final short-reads quality control |  | FastQC | 1h | 
-| 15/4 | Genome assembly |  | Flye | 5h (16 cores) | 
-| 16/4 | Genome Polishing |  | Pilon | 12h (2 cores) |
+| 13/4 | Initial reads quality control | Done | FastQC | 1h | 
+| 13/4 | Short-reads trimming | Done | Trimmomatic | 3h | 
+| 14/4 | Final short-reads quality control | In progress | FastQC | 1h | 
+| 15/4 | Genome assembly |  | Flye | 48h (1 core) | 
+| 15/4 | Genome assembly |  | Canu | 18h (2 cores) | 
 | 16/4 | Lab: Genome assembly |  |  | 4h | 
+| 16/4 | Genome Polishing |  | Pilon | 24h (2 cores) |
 | 20/4 | Genome assembly quality |  | BUSCO| <15 min | 
 | 20/4 | Genome assembly quality |  | Quast| <15 min | 
-| 21/4 | Assembly Masking |  | RepeatMasker | 1h 40 min (4 cores) | 
-| 23/4 | Structural Annotation |  | BRAKER2 | 3h (16 cores) | 
-| 24/4 | Functional Annotation |  | eggNOG-mapper | 2h (1 core) | 
+| 21/4 | Assembly Masking |  | RepeatMasker | 8h (2 cores) | 
+| 23/4 | Structural Annotation |  | BRAKER3 | 24h (1 core) | 
+| 24/4 | Functional Annotation |  | eggNOG-mapper | 18h (1 core) | 
 | 28/4 | Lab: Annotation |  |  | 4h | 
 | 1/5 | RNA mapping |  | HISAT2 | 20 min (16 cores) |
 | 2/5 | Read counting |  | FeatureCounts| 12h (1 core) |
-| 4/5 | Differential Expression |  | DESeq | few minutes |
+| 4/5 | Differential Expression |  | DESeq2 | few minutes |
 | 4-11/5 | Wiki writing: Methods and Result |  | Github |  |
 | 11/5 | Lab: RNA mapping |  |  | 4h | 
 | 11-19/5 | Wiki writing: Discussion |  | Github |  |
@@ -65,7 +67,7 @@ The wiki will be continously updated with the methology as the analysis have bee
 | 26/5 | Project presentations |  | - | whole day | 
 
 ## Data Management
-The project will be located on UPPMAX and organized into the directories _data_, _analyses_ and _code_. _data_ will contain soft links to the raw reads, the trimmed sequence data and the metadata. The _analyses_ will contain files related to the analyses, divided into sub-directories for each phase, and step of the analysis pipline. _code_ will contain the code used to run the analyses. All files will have informative names where the version or date is included in the name. 
+The project will be located on UPPMAX and organized into the directories _data_, _analyses_ and _code_. _data_ will contain soft links to the raw reads, the trimmed sequence data and the metadata. The _analyses_ will contain files related to the analyses, divided into sub-directories for each phase (e.g. `01_preprocessing`), and step of the analysis pipline (e.g. ´fastqc_initial`). The subdirectories will be named according to which data has been analysed and with what software, the date when the analysis started will also be included. E.g. `analyses/01_preprocessing/fastqc_initial` will contain 3 directories `chr3_illumina_[date]`, ´chr3_nanopore_[date]` and ´transcriptomic_[date]`. _code_ will contain the code used to run the analyses. All files will have informative names where the version or date is included in the name. 
 
 As the home directory on UPPMAX can only store up to 32 Gb, the big data will be compressed, accessible through another remote directory. 
 
