@@ -41,6 +41,7 @@ The wiki will be continously updated with the methology as the analysis have bee
 | 14/4 | Final short-reads quality control | In progress | FastQC | 1h | 
 | 15/4 | Genome assembly |  | Flye | 24h (2 core) |  
 | 16/4 | Lab: Genome assembly |  |  | 4h | 
+| 16/4 | Mapping|  | BWA, Samtools | 4h (2 cores) |
 | 16/4 | Genome Polishing |  | Pilon | 24h (2 cores) |
 | 20/4 | Genome assembly quality |  | BUSCO| <15 min | 
 | 20/4 | Genome assembly quality |  | Quast| <15 min | 
