@@ -9,3 +9,6 @@ Trimmomatic Slurm job failed because of not enough time alocated. Resent slurm j
 
 **2026/04/15**
 Trimmomatric Slurm job failed due to insignificant time alocated. Decide to only trim genomic illumina reads with same parameters. Initial quality control of Nanopore long-reads using FastQC allocating 2 cores and 30 minutes. Trimming of Nanopore long-reads using NanoFilt, 2 cores and 30 minutes. Reorganized local directory for good structure. Second quality control of genomic reads using FastQC. 
+
+**2026/04/16**
+Redid trimming of genomic illumina short-reads due to previous trimming producing insufficent files (2 cores, 5 hours). Started the phase of Genome Assembly by first genome assembly with Flye (2 cores, 40 hours). Wrote script for short-reads mapping and genome polishing using Pilon. 
