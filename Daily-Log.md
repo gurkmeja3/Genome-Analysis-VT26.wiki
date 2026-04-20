@@ -12,3 +12,6 @@ Trimmomatric Slurm job failed due to insignificant time alocated. Decide to only
 
 **2026/04/16**
 Redid trimming of genomic illumina short-reads due to previous trimming producing insufficent files (2 cores, 5 hours). Started the phase of Genome Assembly by first genome assembly with Flye (2 cores, 40 hours). Wrote script for short-reads mapping and genome polishing using Pilon. 
+
+**2026/04/18**
+Polished genome assembly with Pilon, took 1 hour with 2 cores. 
