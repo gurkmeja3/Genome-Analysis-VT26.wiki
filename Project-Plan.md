@@ -43,9 +43,9 @@ The wiki will be continously updated with the methology as the analysis have bee
 | 16/4 | Lab: Genome assembly | Done |  | 4h | 
 | 16/4 | Mapping of short-reads| Done | BWA, Samtools | 4h (2 cores) |
 | 16/4 | Genome Polishing | Done | Pilon | 24h (2 cores) |
-| 20/4 | Genome assembly quality |  | BUSCO| <15 min | 
-| 20/4 | Genome assembly quality |  | Quast| <15 min | 
-| 20/4 | Genome assembly quality |  | Mercury| <15 min | 
+| 20/4 | Genome assembly quality | Done | BUSCO| <15 min | 
+| 20/4 | Genome assembly quality | Done | Quast| <15 min | 
+| 20/4 | Genome assembly quality | Postponed | Mercury| <15 min | 
 | 21/4 | Assembly Masking |  | RepeatMasker | 8h (2 cores) | 
 | 23/4 | Structural Annotation |  | BRAKER3 | 24h (1 core) | 
 | 24/4 | Functional Annotation |  | eggNOG-mapper | 18h (1 core) | 
