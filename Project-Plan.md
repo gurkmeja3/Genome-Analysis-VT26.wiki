@@ -13,7 +13,8 @@ The workflow of the project will consist of 4 main phases that include the basic
 
 Additionally, the workflow diagram explains the methodology in more detail, where each step of the analysis is represented as well as the software utilized. The in- and output data is displayed by the arrows.
 
-<img width="549" height="801" alt="Kopia av Namnlöst diagram drawio (3)" src="https://github.com/user-attachments/assets/f66c2054-47cf-442c-b904-5b568e34755c" />
+<img width="790" height="801" alt="Namnlöst diagram drawio (1)" src="https://github.com/user-attachments/assets/608901c0-dc0e-4598-a8b4-19fb41bc7df0" />
+
 
 The most time consuming bottlenecks in the analysis are identified:
 * Genome Assembly with _Flye_ - 24h
