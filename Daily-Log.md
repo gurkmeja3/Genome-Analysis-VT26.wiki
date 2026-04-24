@@ -18,3 +18,6 @@ Polished genome assembly with Pilon, took 1 hour with 2 cores.
 
 **2026/04/20**
 Evaluated polished genome assembly using BUSCO and QUAST, took 4 minutes using 2 cores. Updated wiki about methods in phase Genome Assembly.
+
+**2026/04/23**
+Masked the genome using first RepeatModeler and a generated de novo database from the polished assembly (took 1h05, 2 cores), and secondly RepeatMasker (took 8 minutes, 2 cores)
