@@ -24,3 +24,9 @@ Masked the genome using first RepeatModeler and a generated de novo database fro
 
 **2026/04/27**
 Mapping of transcriptome reads to the masked genome using HISAT2 (took 1h10min with 2 cores). 
+
+**2026/05/04**
+Structural annotation performed using BRAKER3, took 7h using 2 cores. 
+
+**2026/05/05**
+Functional annotation using eggNOG-mapper. Also featureCounts. 
