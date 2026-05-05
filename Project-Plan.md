@@ -51,11 +51,11 @@ The wiki will be continously updated with the methology as the analysis have bee
 | 20/4 | Genome assembly quality | Postponed | Mercury| <15 min | 
 | 21/4 | Assembly Masking | Done | RepeatMasker | 8h (2 cores) | 
 | 1/5 | RNA mapping | Done | HISAT2 | 20 min (16 cores) |
-| 23/4 | Structural Annotation |  | BRAKER3 | 24h (1 core) | 
-| 24/4 | Functional Annotation |  | eggNOG-mapper | 18h (1 core) | 
-| 28/4 | Lab: Annotation |  |  | 4h | 
-| 1/5 | Read counting |  | FeatureCounts| 12h (1 core) |
-| 2/5 | Differential Expression |  | DESeq2 | few minutes |
+| 23/4 | Structural Annotation | Done | BRAKER3 | 24h (1 core) | 
+| 24/4 | Functional Annotation | In progress... | eggNOG-mapper | 18h (1 core) | 
+| 28/4 | Lab: Annotation | Done |  | 4h | 
+| 1/5 | Read counting | In progress... | FeatureCounts| 12h (1 core) |
+| 2/5 | Differential Expression |  | DESeq2 in R | few minutes |
 | 4/5 | Cloroplast Assembly and Annotation |  | GetOrganelle | 2h (2 cores) |
 | 4-11/5 | Wiki writing: Methods and Result |  | Github |  |
 | 11/5 | Lab: RNA mapping |  |  | 4h | 
