@@ -52,13 +52,13 @@ The wiki will be continously updated with the methology as the analysis have bee
 | 21/4 | Assembly Masking | Done | RepeatMasker | 8h (2 cores) | 
 | 1/5 | RNA mapping | Done | HISAT2 | 20 min (16 cores) |
 | 23/4 | Structural Annotation | Done | BRAKER3 | 24h (1 core) | 
-| 24/4 | Functional Annotation | In progress... | eggNOG-mapper | 18h (1 core) | 
+| 24/4 | Functional Annotation | Done | eggNOG-mapper | 18h (1 core) | 
 | 28/4 | Lab: Annotation | Done |  | 4h | 
-| 1/5 | Read counting | In progress... | FeatureCounts| 12h (1 core) |
-| 2/5 | Differential Expression |  | DESeq2 in R | few minutes |
-| 4/5 | Cloroplast Assembly and Annotation |  | GetOrganelle | 2h (2 cores) |
-| 4-11/5 | Wiki writing: Methods and Result |  | Github |  |
-| 11/5 | Lab: RNA mapping |  |  | 4h | 
+| 1/5 | Read counting | Done | FeatureCounts| 12h (1 core) |
+| 2/5 | Differential Expression | Done | DESeq2 in R | few minutes |
+| 4/5 | Cloroplast Assembly and Annotation | Postponed | GetOrganelle | 2h (2 cores) |
+| 4-11/5 | Wiki writing: Methods and Result | In progress... | Github |  |
+| 11/5 | Lab: RNA mapping | Done |  | 4h | 
 | 11-19/5 | Wiki writing: Discussion |  | Github |  |
 | 19/5 | Lab: DE analysis |  |  | 4h | 
 | 19-22/5 | Wiki writing: Finalize |  | Github |  |
