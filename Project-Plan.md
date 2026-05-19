@@ -59,9 +59,8 @@ The wiki will be continously updated with the methology as the analysis have bee
 | 4/5 | Cloroplast Assembly and Annotation | Postponed | GetOrganelle | 2h (2 cores) |
 | 4-11/5 | Wiki writing: Methods and Result | In progress... | Github |  |
 | 11/5 | Lab: RNA mapping | Done |  | 4h | 
-| 11-19/5 | Wiki writing: Discussion |  | Github |  |
-| 19/5 | Lab: DE analysis |  |  | 4h | 
-| 19-22/5 | Wiki writing: Finalize |  | Github |  |
+| 11-22/5 | Wiki writing: Discussion and Finalize | In progress... | Github |  |
+| 22/5 | Lab: DE analysis |  |  | 4h | 
 | 22/5 | Deadline: Wiki |  | - | - | 
 | 25/5 | Deadline: Presentation slides |  | - | - | 
 | 26/5 | Project presentations |  | - | whole day | 
