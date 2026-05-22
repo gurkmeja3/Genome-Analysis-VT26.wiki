@@ -2,7 +2,7 @@
 This project is based on the article "Chromosome-level genome assembly of _Niphotrichum japonicum_ provides new insight into heat stress responses in mosses" by Zhou et.al. published in Frontier in Plant Science, October 2023. The aim of the article is to analysis the heat tolerance mechanism of the moss _Niphotrichum japonicum_ from a bioinformatic perspective. The article performs a _de novo_ genome assembly, comparative genomic analysis with different mosses and a transcriptomic analysis.
 
 ## Objective
-The project aim is to reanalyse the sequence data and recreate the general approach in the article by Zhou et.al. 2023 through analysis with selected methods, with the goal to get an practical introduction to bioinformatic tools for genome analysis. The genome analysis will be performed on chromosome 3. 
+The project aim is to reanalyse the sequence data and recreate the general approach in the article by Zhou et.al. 2023 through analysis with selected methods, with the goal to get an practical introduction to bioinformatic tools for genome analysis. The genome analysis will be performed on Chromosome 3. 
 
 ## Scope
 The workflow of the project will consist of 4 main phases that include the basic analysis that should be performed:
@@ -13,9 +13,7 @@ The workflow of the project will consist of 4 main phases that include the basic
 
 Additionally, the workflow diagram explains the methodology in more detail, where each step of the analysis is represented as well as the software utilized. The in- and output data is displayed by the arrows.
 
-
-<img width="790" height="791" alt="Namnlöst diagram drawio (2)" src="https://github.com/user-attachments/assets/344cdb7b-bb77-46c0-99af-04627b7b4702" />
-
+<img width="790" height="791" alt="GA_project_workflow" src="https://github.com/user-attachments/assets/a5cc99cd-7d12-4473-b030-4d8c91222744" />
 
 
 The most time consuming bottlenecks in the analysis are identified:
@@ -47,8 +45,7 @@ The wiki will be continously updated with the methology as the analysis have bee
 | 16/4 | Mapping of short-reads| Done | BWA, Samtools | 4h (2 cores) |
 | 16/4 | Genome Polishing | Done | Pilon | 24h (2 cores) |
 | 20/4 | Genome assembly quality | Done | BUSCO| <15 min | 
-| 20/4 | Genome assembly quality | Done | Quast| <15 min | 
-| 20/4 | Genome assembly quality | Postponed | Mercury| <15 min | 
+| 20/4 | Genome assembly quality | Done | Quast| <15 min |  
 | 21/4 | Assembly Masking | Done | RepeatMasker | 8h (2 cores) | 
 | 1/5 | RNA mapping | Done | HISAT2 | 20 min (16 cores) |
 | 23/4 | Structural Annotation | Done | BRAKER3 | 24h (1 core) | 
@@ -56,11 +53,10 @@ The wiki will be continously updated with the methology as the analysis have bee
 | 28/4 | Lab: Annotation | Done |  | 4h | 
 | 1/5 | Read counting | Done | FeatureCounts| 12h (1 core) |
 | 2/5 | Differential Expression | Done | DESeq2 in R | few minutes |
-| 4/5 | Cloroplast Assembly and Annotation | Postponed | GetOrganelle | 2h (2 cores) |
-| 4-11/5 | Wiki writing: Methods and Result | In progress... | Github |  |
+| 4-11/5 | Wiki writing: Methods and Result | Done | Github |  |
 | 11/5 | Lab: RNA mapping | Done |  | 4h | 
-| 11-22/5 | Wiki writing: Discussion and Finalize | In progress... | Github |  |
-| 22/5 | Lab: DE analysis |  |  | 4h | 
+| 11-22/5 | Wiki writing: Discussion and Finalize | Done | Github |  |
+| 22/5 | Lab: DE analysis | Done | Githib | 4h | 
 | 22/5 | Deadline: Wiki |  | - | - | 
 | 25/5 | Deadline: Presentation slides |  | - | - | 
 | 26/5 | Project presentations |  | - | whole day | 
